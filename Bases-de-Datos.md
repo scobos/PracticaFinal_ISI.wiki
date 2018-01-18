@@ -1,0 +1,3 @@
+Hemos pensado meter en una o varias bases de datos(lo comprobaremos cuando realmente veamos qué queremos meter) las querys que más tiempo o memoria ocupen. Hemos visto que en Heroku tenemos la restricción de 10000 filas de bases de datos, por lo que tendremos que restringir esas querys, ya que algunas querys rellenarán muchas más filas que esas 10000. 
+
+La base de datos será útil ya que cuando la aplicación esté lanzada, podremos calcular esas querys de forma mucho más rápida. 
